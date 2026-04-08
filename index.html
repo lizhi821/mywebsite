@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的可爱小窝 | 个人网站</title>
+    <!-- 链接独立CSS文件 -->
+    <link rel="stylesheet" href="style.css">
+    <!-- 引入图标库（可选，用于装饰） -->
+    <link rel="stylesheet" href="https://cdn.bootcdn.net/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <img src="https://img0.baidu.com/it/u=1175349655,1285949870&fm=253&app=138&f=JPEG?w=237&h=232" alt="">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">🍬 我的小窝</a>
+            <ul class="nav-menu">
+                <li><a href="#home">首页</a></li>
+                <li><a href="#about">关于我</a></li>
+                <li><a href="#works">作品</a></li>
+                <li><a href="#contact">联系我</a></li>
+            </ul>
+            <!-- 移动端汉堡菜单 -->
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 首页Banner -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Hi, 我是李雪<span class="highlight"></span> 👋</h1>
+            <p class="hero-subtitle">计算机专业学生 | 编程初学者 | 可爱事物爱好者</p>
+            <a href="#about" class="btn">了解更多</a>
+        </div>
+        <div class="hero-decoration">
+            <div class="cloud cloud1">☁️</div>
+            <div class="cloud cloud2">☁️</div>
+            <div class="cloud cloud3">☁️</div>
+        </div>
+    </section>
+
+    <!-- 关于我 -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">关于我 🐰</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>你好呀！</h3>
+                    <p>我是一名计算机专业的大专学生，目前正在学习编程，对前端开发充满兴趣~</p>
+                    <p>喜欢一切可爱的事物，也希望能做出温暖又好看的网页！</p>
+                    <div class="skills">
+                        <span class="skill-tag">HTML</span>
+                        <span class="skill-tag">CSS</span>
+                        <span class="skill-tag">C语言</span>
+                        <span class="skill-tag">AI工具</span>
+                    </div>
+                </div>
+                <div class="about-img">
+                    <div class="avatar">
+                        <i class="fa-solid fa-user-astronaut"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 作品展示 -->
+    <section id="works" class="works">
+        <div class="container">
+            <h2 class="section-title">我的作品 🎀</h2>
+            <div class="works-grid">
+                <div class="work-card">
+                    <div class="work-img">
+                        <i class="fa-solid fa-laptop-code"></i>
+                    </div>
+                    <h3>编程练习</h3>
+                    <p>C语言入门项目，从基础语法到小工具开发</p>
+                </div>
+                <div class="work-card">
+                    <div class="work-img">
+                        <i class="fa-solid fa-palette"></i>
+                    </div>
+                    <h3>网页设计</h3>
+                    <p>响应式个人网站，粉色可爱系风格</p>
+                </div>
+                <div class="work-card">
+                    <div class="work-img">
+                        <i class="fa-solid fa-robot"></i>
+                    </div>
+                    <h3>AI实战</h3>
+                    <p>用AI辅助完成的创意项目</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 联系我 -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">联系我18095048259 💌</h2>
+            <div class="contact-content">
+                <p>欢迎来找我玩呀~</p>
+                <div class="social-links">
+                    <a href="#" class="social-link"><i class="fa-brands fa-github"></i></a>
+                    <a href="#" class="social-link"><i class="fa-brands fa-weixin"></i></a>
+                    <a href="#" class="social-link"><i class="fa-brands fa-bilibili"></i></a>
+                    <a href="#" class="social-link"><i class="fa-solid fa-envelope"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <p>Made with ❤️ by  © 2025</p>
+    </footer>
+
+    <!-- 移动端菜单交互JS -->
+    <script>
+        const hamburger = document.querySelector(".hamburger");
+        const navMenu = document.querySelector(".nav-menu");
+
+        hamburger.addEventListener("click", () => {
+            hamburger.classList.toggle("active");
+            navMenu.classList.toggle("active");
+        });
+
+        // 点击导航项关闭菜单
+        document.querySelectorAll(".nav-link").forEach(n => n.addEventListener("click", () => {
+            hamburger.classList.remove("active");
+            navMenu.classList.remove("active");
+        }));
+    </script>
+</body>
+</html>
